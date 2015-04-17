@@ -12,6 +12,20 @@ Das will dieses Projekt ändern. Ziel ist eine URL zu einer .ics Kalenderdatei m
 
 *Hier mag das Projektteam bitte gerne Details ergänzen.*
 
+# Thema:
+
+Veranstaltungskalender als “Heatmap”
+
+# Wer:
+
+Matthias Günther
+
+# Was:
+
+Analog zu “Wo steppt der Bär in Wien?” (http://pythagoras.pickl.eu/baer/baer.html) wollen wir auch für Bonn einen visuellen Veranstaltungskalender machen.
+
+*Hier mag das Projektteam bitte gerne Details ergänzen.*
+
 ***
 
 **+++ Template +++ bitte kopieren und stehen lassen +++**
