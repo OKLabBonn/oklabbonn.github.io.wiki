@@ -39,10 +39,20 @@ Demo: http://penpendede.github.io/stolperstein-bonn/
 
 *Hier mag das Projektteam bitte gerne Details ergänzen.*
 
+# Busse und Bahnen in Echtzeit
+
+## Wer:
+
+Toralf Rustenbach ([@rustus](https://twitter.com/rustus))
+
+## Was:
+
+Analog zur “DB Radar” App sollen die Echtzeit-Bewegungsdaten der Busse und Bahnen des VRS visualisiert werden.
+
+*Hier mag das Projektteam bitte gerne Details ergänzen.*
+
 ***
-
 **+++ Template +++ bitte kopieren und stehen lassen +++**
-
 ***
 
 # *Thema*
@@ -54,3 +64,5 @@ Demo: http://penpendede.github.io/stolperstein-bonn/
 ## Was:
 
 *Beschreibung des Projekts*
+
+*Hier mag das Projektteam bitte gerne Details ergänzen.*
