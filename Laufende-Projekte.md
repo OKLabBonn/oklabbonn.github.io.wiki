@@ -33,9 +33,14 @@ Josef ‘Jupp’ Schugt ([@penpendede](https://twitter.com/penpendede))
 
 Gedenkstolpersteine im Straßenpflaster auch für Bonn.
 
-Siehe: http://codefor.de/projekte/2014-04-30-stolpersteine-app.html
-https://github.com/penpendede/stolperstein-bonn
-Demo: http://penpendede.github.io/stolperstein-bonn/
+Siehe:
+
++ http://codefor.de/projekte/2014-04-30-stolpersteine-app.html
++ https://github.com/penpendede/stolperstein-bonn
+
+Demo:
+
++ http://penpendede.github.io/stolperstein-bonn/
 
 *Hier mag das Projektteam bitte gerne Details ergänzen.*
 
