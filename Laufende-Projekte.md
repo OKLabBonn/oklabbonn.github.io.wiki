@@ -56,6 +56,28 @@ Analog zur “DB Radar” App sollen die Echtzeit-Bewegungsdaten der Busse und B
 
 *Hier mag das Projektteam bitte gerne Details ergänzen.*
 
+# Baustellen (und Parkhausdaten?)
+
+## Wer:
+
+Stephan Lentzen (@Wipokar)
+
+## Was:
+
+Es sollen alle aktuell existierenden (und geplanten?) Bonner Baustellen (und gegebenenfalls Parkhausdaten) visualisiert werden.
+
+BETA:
+
++ http://bit.ly/1CiHLZm
+
+Todo:
+
++ Geplante Baustellen
++ Verschönerung
++ NOCH BENÖTIGT: “Proxy” für Echtzeitzugriff / CORS Javascript
+
+*Hier mag das Projektteam bitte gerne Details ergänzen.*
+
 ***
 **+++ Template +++ bitte kopieren und stehen lassen +++**
 ***
